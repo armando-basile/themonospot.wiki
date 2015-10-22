@@ -35,15 +35,15 @@ $ bash ./build-lnx-themonospot-qt.sh [Debug|Release] (to build Qt gui)
 * for themonospot
 ```
 $ cd themonospot/themonospot-console/bin/[Debug|Release]/
-$ mono --debug themonospot-console.exe [--log-console]
+$ mono --debug themonospot-console.exe --test=true 
 ```
 * for themonospot-gtk 
 ```
 $ cd themonospot/themonospot-gui-gtk/bin/[Debug|Release]/
-$ mono --debug themonospot-gui-gtk.exe [--log-console]
+$ mono --debug themonospot-gui-gtk.exe --test=true
 ```
 * for themonospot-qt
 ```
 $ cd themonospot/themonospot-gui-qt/bin/[Debug|Release]/
-$ mono --debug themonospot-gui-qt.exe [--log-console]
+$ mono --debug themonospot-gui-qt.exe --test=true
 ```
